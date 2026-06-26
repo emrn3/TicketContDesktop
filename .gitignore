@@ -1,0 +1,11 @@
+# Sensitive/credential files
+JsonDosyası.json
+eighth-breaker-476313-s6-e7b478dd1dae.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
